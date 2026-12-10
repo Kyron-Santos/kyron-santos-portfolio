@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="pt-AO" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Moquecas — Sabores do Brasil e Mais Além · Benfica, Luanda</title>
+    <meta name="description" content="Restaurante Moquecas no Complexo Turístico Beja, Benfica, Luanda. Sabores do Brasil e Mais Além: moquecas na panela de barro, entradas costeiras, bar e ambiente acolhedor.">
+
+    <!-- Tipografia Editorial: Cormorant Garamond + Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        linen: '#FAF6F0',
+                        linenWarm: '#F2EAE0',
+                        surface: '#FFFFFF',
+                        espresso: '#241A15',
+                        espressoSoft: '#33251E',
+                        terracotta: '#C86D3B',
+                        terracottaDark: '#A85629',
+                        foliage: '#2E4A36',
+                        brass: '#B5894C',
+                        hairline: '#E6DDD0',
+                        mutedInk: '#635850'
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF6F0;
+            color: #241A15;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .editorial-b {
+            border-bottom: 1px solid #E6DDD0;
+        }
+        .editorial-t {
+            border-top: 1px solid #E6DDD0;
+        }
+        .editorial-box {
+            border: 1px solid #E6DDD0;
+        }
+
+        @keyframes subtleReveal {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .reveal {
+            animation: subtleReveal 0.45s ease-out forwards;
+        }
+
+        ::-webkit-scrollbar {
+            width: 7px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF6F0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D1C4B2;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #C86D3B;
+        }
+    </style>
+</head>
+<body class="selection:bg-terracotta selection:text-surface">
+
+    <!-- Barra Superior de Estado ao Vivo (Fuso Horário de Luanda - WAT) -->
+    <div class="bg-espresso text-linen/90 text-xs py-2.5 px-4 sm:px-8 border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-4">
+                <span id="luanda-live-status" class="inline-flex items-center gap-2 font-medium tracking-wide">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                    <span>A verificar horário de Luanda...</span>
+                </span>
+                <span class="hidden md:inline text-white/20">|</span>
+                <a href="https://maps.app.goo.gl/Ra9mD9tgSv3NqC2BA" target="_blank" rel="noopener" class="hidden md:inline-flex items-center gap-1.5 text-linen/80 hover:text-surface transition-colors">
+                    <i class="fa-solid fa-location-dot text-[11px] text-terracotta"></i>
+                    <span>Complexo Turístico Beja · Benfica, Luanda</span>
+                </a>
+            </div>
+            <div class="flex items-center gap-5">
+                <span class="hidden sm:inline text-linen/70">Ter–Dom · 08h00 às 22h00</span>
+                <a href="tel:+244945567053" class="font-semibold text-surface hover:text-brass transition-colors inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-[11px] text-terracotta"></i>
+                    <span>+244 945 567 053</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cabeçalho Editorial Fixo -->
+    <header class="sticky top-0 z-40 bg-linen/95 backdrop-blur-md editorial-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Emblema SVG + Assinatura Oficial -->
+                <a href="#" class="flex items-center gap-3.5 group">
+                    <svg class="w-11 h-11 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <circle cx="26" cy="26" r="24.5" stroke="#241A15" stroke-width="1.2" fill="#FAF6F0"/>
+                        <!-- Sol Dourado & Folhagem Tropical -->
+                        <path d="M18 23C18 18.5817 21.5817 15 26 15C30.4183 15 34 18.5817 34 23" fill="#B5894C"/>
+                        <path d="M14 19C16.5 16.5 20 17.5 21 20C18.2 20.5 15.5 20.2 14 19Z" fill="#2E4A36"/>
+                        <path d="M12 22.5C14.8 20.8 18 21.8 18.8 24C16.2 24.3 13.6 23.8 12 22.5Z" fill="#2E4A36"/>
+                        <!-- Ondas & Panela de Barro Terracota -->
+                        <path d="M12 27.5C16 25.5 21 29.5 26 27.5C31 25.5 36 29.5 40 27.5" stroke="#C86D3B" stroke-width="2.4" stroke-linecap="round"/>
+                        <path d="M14 32.5C18 30.8 22 34.2 26 32.5C30 30.8 34 34.2 38 32.5" stroke="#241A15" stroke-width="1.8" stroke-linecap="round"/>
+                        <path d="M18 37C21 36 24 37.8 26 37C28 36.2 31 37.8 34 37" stroke="#B5894C" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <div class="flex flex-col">
+                        <span class="font-serif text-2xl sm:text-[1.7rem] font-semibold tracking-tight text-espresso leading-none">Moquecas</span>
+                        <span class="text-[9.5px] uppercase tracking-[0.22em] text-terracotta font-semibold mt-1">Sabores do Brasil e Mais Além</span>
+                    </div>
+                </a>
+
+                <!-- Navegação Desktop -->
+                <nav class="hidden lg:flex items-center gap-8 text-sm text-mutedInk font-medium">
+                    <a href="#salao" class="hover:text-espresso transition-colors">O Salão</a>
+                    <a href="#ementa" class="hover:text-espresso transition-colors">Ementa & Barro</a>
+                    <a href="#bar-ambiente" class="hover:text-espresso transition-colors">Bar & Experiência</a>
+                    <a href="#reservas" class="hover:text-espresso transition-colors">Reservar Mesa</a>
+                    <a href="#localizacao" class="hover:text-espresso transition-colors">Benfica · Luanda</a>
+                </nav>
+
+                <!-- CTAs Diretos -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <button onclick="openContactDrawer()" class="px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-espresso editorial-box bg-surface hover:bg-linenWarm transition-colors inline-flex items-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-phone text-[11px] text-terracotta"></i>
+                        <span>945 567 053</span>
+                    </button>
+                    <a href="#reservas" class="px-5 py-2.5 text-xs font-semibold uppercase tracking-wider bg-terracotta hover:bg-terracottaDark text-surface transition-colors">
+                        Reservar Mesa
+                    </a>
+                </div>
+
+                <!-- Botão Menu Mobile -->
+                <button id="mobile-menu-btn" aria-label="Abrir navegação" class="lg:hidden p-2.5 text-espresso editorial-box bg-surface">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Gaveta Mobile -->
+        <div id="mobile-menu-drawer" class="hidden lg:hidden bg-surface editorial-b px-4 pt-3 pb-6 space-y-2">
+            <a href="#salao" onclick="closeMobileMenu()" class="block py-2.5 text-sm text-espresso editorial-b">O Salão em Benfica</a>
+            <a href="#ementa" onclick="closeMobileMenu()" class="block py-2.5 text-sm text-espresso editorial-b">Ementa & Panelas de Barro</a>
+            <a href="#bar-ambiente" onclick="closeMobileMenu()" class="block py-2.5 text-sm text-espresso editorial-b">Bar & Experiência</a>
+            <a href="#reservas" onclick="closeMobileMenu()" class="block py-2.5 text-sm text-espresso editorial-b">Reservar Mesa</a>
+            <a href="#localizacao" onclick="closeMobileMenu()" class="block py-2.5 text-sm text-espresso">Horários & Localização</a>
+            <div class="pt-4 grid grid-cols-2 gap-3">
+                <a href="#reservas" onclick="closeMobileMenu()" class="py-3 text-center text-xs uppercase tracking-wider font-semibold bg-terracotta text-surface">
+                    Reservar Mesa
+                </a>
+                <a href="tel:+244945567053" class="py-3 text-center text-xs uppercase tracking-wider font-semibold bg-linen text-espresso editorial-box flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-phone text-[11px] text-terracotta"></i> 945 567 053
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Secção Inicial Imersiva (Hero) — Retratando o Salão Elegante em Benfica, Luanda -->
+    <section class="relative min-h-[82vh] lg:min-h-[86vh] flex items-center bg-[#18110D] overflow-hidden editorial-b">
+        <!-- Imagem de Fundo do Salão Acolhedor (com opção de carregar a foto oficial local) -->
+        <img
+            id="hero-salon-image"
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=85"
+            alt="Salão elegante do Restaurante Moquecas em Benfica, Luanda, com luz quente, mesas vestidas de terracota, luminárias de fibra natural e folhagens"
+            onerror="this.src='https://placehold.co/1920x1080/241A15/FAF6F0?text=Restaurante+Moquecas+Benfica+Luanda'"
+            class="absolute inset-0 w-full h-full object-cover object-center scale-[1.01] transition-opacity duration-500"
+        >
+
+        <!-- Gradiente Escuro Sofisticado em Tons Terracota e Café para Legibilidade Impecável -->
+        <div class="absolute inset-0 bg-gradient-to-r from-[#18110D]/90 via-[#18110D]/70 to-[#18110D]/40"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#18110D]/85 via-transparent to-[#18110D]/45"></div>
+
+        <!-- Conteúdo Principal Sobreposto -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-8 py-14 lg:py-20 w-full">
+            <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-end">
+                <!-- Painel Editorial Escuro Profundo de Altíssimo Contraste -->
+                <div class="lg:col-span-8 bg-[#18110D]/[0.92] backdrop-blur-md border border-[#C99A5B]/55 p-6 sm:p-10 lg:p-12 shadow-2xl space-y-6 reveal">
+                    <!-- Selo de Localização -->
+                    <div class="inline-flex flex-wrap items-center gap-3 px-3.5 py-1.5 bg-[#241A15]/90 border border-[#C99A5B]/45 text-[#E8DEC8] text-xs uppercase tracking-[0.2em]">
+                        <span class="text-[#E5B973] font-semibold"><i class="fa-solid fa-location-dot mr-1.5"></i>Complexo Turístico Beja</span>
+                        <span class="text-[#C99A5B]/40">•</span>
+                        <span class="text-[#E8DEC8]">Benfica, Luanda</span>
+                    </div>
+
+                    <!-- Título Principal & Subtítulo Oficial -->
+                    <div class="space-y-3">
+                        <h1 class="font-serif text-5xl sm:text-6xl lg:text-[4.35rem] font-medium text-[#FAF4EA] leading-[1.03] tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
+                            Restaurante Moquecas
+                        </h1>
+                        <p class="font-serif italic text-2xl sm:text-3xl lg:text-[2.1rem] text-[#E5B973] font-normal">
+                            Sabores do Brasil e Mais Além
+                        </p>
+                    </div>
+
+                    <p class="text-base sm:text-lg text-[#E8DEC8] max-w-2xl leading-relaxed font-normal">
+                        Um salão iluminado por pendentes de fibra natural e folhagens tropicais, mesas vestidas em tons de barro quente e o aroma autêntico das moquecas servidas fumegantes na panela de barro em Benfica, Luanda.
+                    </p>
+
+                    <!-- Botões de Ação Imediata -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                        <a href="#reservas" class="px-8 py-4 bg-terracotta hover:bg-terracottaDark text-[#FAF4EA] text-xs uppercase tracking-[0.18em] font-semibold text-center transition-colors shadow-lg">
+                            Reservar Mesa
+                        </a>
+                        <a href="tel:+244945567053" class="px-7 py-4 bg-[#FAF4EA] hover:bg-[#E8DEC8] text-[#18110D] text-xs uppercase tracking-[0.18em] font-semibold text-center transition-colors inline-flex items-center justify-center gap-2.5 shadow-lg">
+                            <i class="fa-solid fa-phone text-xs text-terracotta"></i>
+                            <span>Ligar Agora: 945 567 053</span>
+                        </a>
+                    </div>
+
+                    <!-- Destaques Rápidos no Rodapé do Painel Editorial -->
+                    <div class="pt-6 grid grid-cols-2 sm:grid-cols-4 gap-4 border-t border-[#C99A5B]/30 text-xs text-[#E8DEC8]">
+                        <div>
+                            <span class="text-[#E5B973] uppercase tracking-wider block text-[10px] font-semibold">Horário</span>
+                            <span class="font-medium text-[#FAF4EA] mt-0.5 block">Ter–Dom · 08h–22h</span>
+                        </div>
+                        <div>
+                            <span class="text-[#E5B973] uppercase tracking-wider block text-[10px] font-semibold">Especialidade</span>
+                            <span class="font-medium text-[#FAF4EA] mt-0.5 block">Panela de Barro</span>
+                        </div>
+                        <div>
+                            <span class="text-[#E5B973] uppercase tracking-wider block text-[10px] font-semibold">Estacionamento</span>
+                            <span class="font-medium text-[#FAF4EA] mt-0.5 block">Gratuito no Local</span>
+                        </div>
+                        <div>
+                            <span class="text-[#E5B973] uppercase tracking-wider block text-[10px] font-semibold">Instagram</span>
+                            <a href="https://www.instagram.com/restaurante_moquecas" target="_blank" rel="noopener" class="font-medium text-[#FAF4EA] hover:text-[#E5B973] underline mt-0.5 block">@restaurante_moquecas</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cartão Discreto de Visualização do Salão (Protegido por Fundo Escuro Sólido) -->
+                <div class="lg:col-span-4 lg:justify-self-end w-full sm:w-auto">
+                    <div class="bg-[#18110D]/[0.92] backdrop-blur-md border border-[#C99A5B]/50 p-5 sm:max-w-xs space-y-3 text-[#E8DEC8] shadow-2xl">
+                        <div class="flex items-center justify-between">
+                            <span class="text-[10px] uppercase tracking-[0.2em] text-[#E5B973] font-semibold">Ambiente & Sala</span>
+                            <span class="text-xs text-emerald-400 font-medium">4.8 ★ Google</span>
+                        </div>
+                        <p class="font-serif text-lg text-[#FAF4EA] leading-snug">
+                            Mesas em linho terracota, janelas panorâmicas e luz acolhedora.
+                        </p>
+                        <div class="pt-2 flex items-center justify-between gap-2 border-t border-[#C99A5B]/25">
+                            <label for="upload-salon-photo" class="text-[11px] text-[#E8DEC8] hover:text-[#E5B973] underline cursor-pointer inline-flex items-center gap-1.5">
+                                <i class="fa-regular fa-image text-terracotta"></i>
+                                <span>Pré-visualizar foto própria</span>
+                            </label>
+                            <input type="file" id="upload-salon-photo" accept="image/*" class="hidden" onchange="previewCustomHeroPhoto(event)">
+                            <a href="https://maps.app.goo.gl/Ra9mD9tgSv3NqC2BA" target="_blank" rel="noopener" class="text-[11px] text-[#E5B973] hover:underline font-medium">
+                                Mapa →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção O Salão & Identidade Luso-Angolana e Tropical -->
+    <section id="salao" class="py-16 lg:py-24 editorial-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Composição Fotográfica Editorial -->
+                <div class="lg:col-span-6 grid grid-cols-12 gap-4 items-end">
+                    <div class="col-span-7 bg-surface p-2.5 editorial-box">
+                        <div class="aspect-[3/4] overflow-hidden bg-linenWarm">
+                            <img
+                                src="https://images.unsplash.com/photo-1534939561126-855b8675edd7?auto=format&fit=crop&w=850&q=85"
+                                alt="Moqueca tradicional servida fumegante na panela de barro"
+                                onerror="this.src='https://placehold.co/850x1130/C86D3B/FAF6F0?text=Moqueca+na+Panela+de+Barro'"
+                                class="w-full h-full object-cover"
+                            >
+                        </div>
+                        <p class="text-[11px] text-mutedInk pt-2.5">Receita tradicional preparada lentamente no barro.</p>
+                    </div>
+                    <div class="col-span-5 bg-surface p-2.5 editorial-box">
+                        <div class="aspect-[3/4] overflow-hidden bg-linenWarm">
+                            <img
+                                src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=750&q=85"
+                                alt="Detalhes acolhedores da mesa posta em tons quentes"
+                                onerror="this.src='https://placehold.co/750x1000/2E4A36/FAF6F0?text=Hospitalidade+em+Luanda'"
+                                class="w-full h-full object-cover"
+                            >
+                        </div>
+                        <p class="text-[11px] text-mutedInk pt-2.5">Elegância tropical no Complexo Turístico Beja.</p>
+                    </div>
+                </div>
+
+                <!-- Narrativa Editorial -->
+                <div class="lg:col-span-6 space-y-6">
+                    <p class="text-xs uppercase tracking-[0.22em] text-terracotta font-semibold">Nossa Essência · Benfica, Luanda</p>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.85rem] font-medium text-espresso leading-tight">
+                        Onde o calor do barro encontra a hospitalidade de Luanda.
+                    </h2>
+                    <p class="text-mutedInk leading-relaxed">
+                        Localizado no <strong>Complexo Turístico Beja</strong>, em Benfica, o <strong>Restaurante Moquecas</strong> nasceu para unir o melhor da tradição culinária brasileira aos sabores frescos da costa angolana. O nosso salão foi desenhado para envolver cada visita numa atmosfera serena: toalhas em tom terracota, cadeiras de madeira escura, grandes janelas panorâmicas e luminárias artesanais entrelaçadas por folhagens verdes.
+                    </p>
+                    <p class="text-mutedInk leading-relaxed">
+                        Aberto de <strong>terça-feira a domingo, das 08h00 às 22h00</strong>, acolhemos desde pequenos-almoços tranquilos e almoços executivos até longas reuniões familiares ao fim de semana, sempre com serviço de mesa dedicado e estacionamento gratuito à porta.
+                    </p>
+
+                    <div class="pt-5 editorial-t grid sm:grid-cols-2 gap-5 text-sm">
+                        <div class="flex items-start gap-3">
+                            <span class="w-7 h-7 bg-linenWarm editorial-box flex items-center justify-center text-terracotta text-xs shrink-0 mt-0.5">
+                                <i class="fa-solid fa-fire-burner"></i>
+                            </span>
+                            <div>
+                                <strong class="font-semibold text-espresso block">Panelas de Barro Artesanais</strong>
+                                <span class="text-xs text-mutedInk">Servidas borbulhantes à mesa, preservando aroma e temperatura.</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <span class="w-7 h-7 bg-linenWarm editorial-box flex items-center justify-center text-foliage text-xs shrink-0 mt-0.5">
+                                <i class="fa-solid fa-leaf"></i>
+                            </span>
+                            <div>
+                                <strong class="font-semibold text-espresso block">Salão Climatizado & Panorâmico</strong>
+                                <span class="text-xs text-mutedInk">Ambiente luminoso, tranquilo e acolhedor para crianças e grupos.</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <span class="w-7 h-7 bg-linenWarm editorial-box flex items-center justify-center text-brass text-xs shrink-0 mt-0.5">
+                                <i class="fa-solid fa-car"></i>
+                            </span>
+                            <div>
+                                <strong class="font-semibold text-espresso block">Estacionamento Gratuito</strong>
+                                <span class="text-xs text-mutedInk">Parque privativo no Complexo Beja e lugares livres na rua.</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3">
+                            <span class="w-7 h-7 bg-linenWarm editorial-box flex items-center justify-center text-terracotta text-xs shrink-0 mt-0.5">
+                                <i class="fa-regular fa-credit-card"></i>
+                            </span>
+                            <div>
+                                <strong class="font-semibold text-espresso block">Multicaixa & Cartões</strong>
+                                <span class="text-xs text-mutedInk">Pagamentos rápidos por TPA, débito e crédito.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção Ementa Interativa Sincronizada com Reservas -->
+    <section id="ementa" class="py-16 lg:py-24 bg-surface editorial-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-10 editorial-b">
+                <div class="space-y-2 max-w-xl">
+                    <p class="text-xs uppercase tracking-[0.22em] text-terracotta font-semibold">Carta Gastronómica</p>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-medium text-espresso">Sabores do Brasil e Mais Além.</h2>
+                </div>
+                <p class="text-sm text-mutedInk max-w-md">
+                    Explore as categorias abaixo e clique em <strong>“+ Adicionar à Reserva”</strong> para sincronizar os seus pratos favoritos diretamente com o pedido de mesa.
+                </p>
+            </div>
+
+            <!-- Categorias Clicáveis -->
+            <div class="flex flex-wrap gap-2.5 py-8" role="tablist">
+                <button onclick="selectMenuCategory('moquecas')" data-cat="moquecas" class="menu-cat-btn px-5 py-3 text-xs uppercase tracking-wider font-semibold transition-colors cursor-pointer bg-espresso text-surface">
+                    Moquecas na Panela de Barro
+                </button>
+                <button onclick="selectMenuCategory('entradas')" data-cat="entradas" class="menu-cat-btn px-5 py-3 text-xs uppercase tracking-wider font-semibold transition-colors cursor-pointer bg-linen text-mutedInk editorial-box hover:text-espresso">
+                    Entradas & Petiscos
+                </button>
+                <button onclick="selectMenuCategory('acompanhamentos-bar')" data-cat="acompanhamentos-bar" class="menu-cat-btn px-5 py-3 text-xs uppercase tracking-wider font-semibold transition-colors cursor-pointer bg-linen text-mutedInk editorial-box hover:text-espresso">
+                    Acompanhamentos, Sobremesas & Bar
+                </button>
+            </div>
+
+            <!-- Grelha de Pratos -->
+            <div id="menu-items-container" class="grid md:grid-cols-2 gap-x-12 gap-y-2">
+                <!-- Preenchido via JavaScript -->
+            </div>
+
+            <!-- Barra de Sincronização com Reserva -->
+            <div id="selected-dishes-bar" class="hidden mt-10 p-5 bg-linenWarm editorial-box flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 reveal">
+                <div>
+                    <span class="text-[11px] uppercase tracking-widest text-terracotta font-semibold block">Pratos pré-selecionados (<span id="selected-count">0</span>)</span>
+                    <p id="selected-summary-text" class="font-serif text-xl text-espresso mt-0.5"></p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3">
+                    <button onclick="clearAllSelectedDishes()" class="px-4 py-2 text-xs text-mutedInk hover:text-espresso underline cursor-pointer">
+                        Limpar todos
+                    </button>
+                    <a href="#reservas" class="px-6 py-3 bg-terracotta hover:bg-terracottaDark text-surface text-xs uppercase tracking-wider font-semibold transition-colors">
+                        Concluir na Reserva
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção Bar, Caipirinhas & Experiência -->
+    <section id="bar-ambiente" class="py-16 lg:py-24 bg-espresso text-linen editorial-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 space-y-6">
+                    <p class="text-xs uppercase tracking-[0.22em] text-brass font-semibold">Bar & Cafetaria · 08h00 às 22h00</p>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-surface leading-tight">
+                        Caipirinhas frescas, cervejas bem geladas e café da manhã ao jantar.
+                    </h2>
+                    <p class="text-linen/80 leading-relaxed">
+                        Para acompanhar o calor da moqueca ou começar a tarde em Benfica, o nosso bar prepara caipirinhas com frutas tropicais frescas, serve uma seleção cuidada de cervejas extremamente geladas, vinhos brancos e rosés frescos, além de cafetaria completa desde as 08h00 da manhã.
+                    </p>
+
+                    <div class="grid sm:grid-cols-3 gap-5 pt-4 border-t border-white/15">
+                        <div>
+                            <span class="font-serif text-2xl text-terracotta block">Caipirinhas</span>
+                            <p class="text-xs text-linen/70 mt-1 leading-relaxed">Lima, maracujá e frutas tropicais preparadas na hora.</p>
+                        </div>
+                        <div>
+                            <span class="font-serif text-2xl text-brass block">Cervejas & Vinhos</span>
+                            <p class="text-xs text-linen/70 mt-1 leading-relaxed">Rótulos frescos escolhidos para harmonizar com peixes e mariscos.</p>
+                        </div>
+                        <div>
+                            <span class="font-serif text-2xl text-emerald-400 block">Desde as 08h</span>
+                            <p class="text-xs text-linen/70 mt-1 leading-relaxed">Café expresso, chás e pausas tranquilas no Complexo Beja.</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-2 flex flex-wrap items-center gap-4">
+                        <a href="https://www.instagram.com/restaurante_moquecas" target="_blank" rel="noopener" class="px-5 py-3 text-xs uppercase tracking-wider font-semibold text-surface border border-white/25 hover:bg-white/10 transition-colors inline-flex items-center gap-2">
+                            <i class="fa-brands fa-instagram text-sm text-terracotta"></i>
+                            <span>@restaurante_moquecas</span>
+                        </a>
+                        <a href="tel:+244945567053" class="text-xs uppercase tracking-wider font-semibold text-brass hover:text-surface transition-colors inline-flex items-center gap-2">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>Encomendas & Dúvidas: 945 567 053</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6">
+                    <figure class="bg-espressoSoft p-3 sm:p-4 border border-white/15">
+                        <div class="aspect-[16/11] overflow-hidden bg-espresso">
+                            <img
+                                src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=85"
+                                alt="Bebidas tropicais e serviço de bar do Restaurante Moquecas"
+                                onerror="this.src='https://placehold.co/1200x825/33251E/FAF6F0?text=Bar+e+Caipirinhas+Moquecas'"
+                                class="w-full h-full object-cover"
+                            >
+                        </div>
+                        <figcaption class="pt-3 flex items-center justify-between text-xs text-linen/70">
+                            <span>Serviço completo de bar e cafetaria em Benfica, Luanda.</span>
+                            <span>Ter–Dom · 08h00–22h00</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção Sistema Completo de Reserva de Mesa -->
+    <section id="reservas" class="py-16 lg:py-24 editorial-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                <!-- Coluna de Informação & Contacto Direto -->
+                <div class="lg:col-span-5 space-y-6">
+                    <p class="text-xs uppercase tracking-[0.22em] text-terracotta font-semibold">Reservas de Mesa</p>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-espresso leading-tight">
+                        Reserve a sua mesa em Benfica.
+                    </h2>
+                    <p class="text-mutedInk leading-relaxed">
+                        Configure os detalhes da sua visita abaixo. O sistema valida automaticamente os nossos dias e horários de funcionamento e gera um comprovativo digital pronto para o seu calendário ou confirmação direta por telefone / SMS.
+                    </p>
+
+                    <div class="p-6 bg-surface editorial-box space-y-4">
+                        <h3 class="font-serif text-2xl text-espresso">Horário & Linha Direta</h3>
+                        <ul class="text-sm text-mutedInk space-y-2.5">
+                            <li class="flex justify-between pb-2 editorial-b">
+                                <span>Terça-feira a Domingo</span>
+                                <strong class="text-espresso font-semibold">08h00 – 22h00</strong>
+                            </li>
+                            <li class="flex justify-between text-terracotta">
+                                <span>Segunda-feira</span>
+                                <strong class="font-semibold">Encerrado</strong>
+                            </li>
+                        </ul>
+
+                        <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <a href="tel:+244945567053" class="py-3 px-4 bg-linenWarm hover:bg-hairline/70 text-espresso editorial-box text-xs uppercase tracking-wider font-semibold flex items-center justify-center gap-2 transition-colors">
+                                <i class="fa-solid fa-phone text-[11px] text-terracotta"></i>
+                                <span>Ligar: 945 567 053</span>
+                            </a>
+                            <a href="sms:+244945567053" class="py-3 px-4 bg-surface hover:bg-linen text-espresso editorial-box text-xs uppercase tracking-wider font-semibold flex items-center justify-center gap-2 transition-colors">
+                                <i class="fa-regular fa-comment-dots text-[11px] text-foliage"></i>
+                                <span>Enviar SMS</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de Reserva -->
+                <div class="lg:col-span-7">
+                    <div class="bg-surface p-6 sm:p-10 editorial-box">
+                        <form id="booking-form" onsubmit="handleReservationSubmit(event)" class="space-y-6">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="bk-name" class="block text-[11px] uppercase tracking-wider font-semibold text-mutedInk mb-2">Nome Completo *</label>
+                                    <input type="text" id="bk-name" required placeholder="Ex: Carlos Alberto Mendes" class="w-full px-4 py-3 bg-linen/70 editorial-box focus:bg-surface focus:border-terracotta focus:outline-none text-sm text-espresso">
+                                </div>
+                                <div>
+                                    <label for="bk-phone" class="block text-[11px] uppercase tracking-wider font-semibold text-mutedInk mb-2">Telemóvel de Contacto *</label>
+                                    <input type="tel" id="bk-phone" required placeholder="Ex: +244 923 000 000" class="w-full px-4 py-3 bg-linen/70 editorial-box focus:bg-surface focus:border-terracotta focus:outline-none text-sm text-espresso">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-3 gap-5">
+                                <div>
+                                    <label for="bk-date" class="block text-[11px] uppercase tracking-wider font-semibold text-mutedInk mb-2">Data *</label>
+                                    <input type="date" id="bk-date" required onchange="validateBookingDate()" class="w-full px-4 py-3 bg-linen/70 editorial-box focus:bg-surface focus:border-terracotta focus:outline-none text-sm text-espresso">
+                                </div>
+                                <div>
+                                    <label for="bk-time" class="block text-[11px] uppercase tracking-wider font-semibold text-mutedInk mb-2">Hora (08h00 – 21h30) *</label>
+                                    <select id="bk-time" required class="w-full px-4 py-3 bg-linen/70 editorial-box focus:bg-surface focus:border-terracotta focus:outline-none text-sm text-espresso">
+                                        <!-- Preenchido entre 08:00 e 21:30 -->
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="bk-guests" class="block text-[11px] uppercase tracking-wider font-semibold text-mutedInk mb-2">Nº de Pessoas *</label>
+                                    <select id="bk-guests" required class="w-full px-4 py-3 bg-linen/70 editorial-box focus:bg-surface focus:border-terracotta focus:outline-none text-sm text-espresso">
+                                        <option value="1 Pessoa">1 Pessoa</option>
+                                        <option value="2 Pessoas" selected>2 Pessoas</option>
+                                        <option value="3 Pessoas">3 Pessoas</option>
+                                        <option value="4 Pessoas">4 Pessoas</option>
+                                        <option value="5 a 6 Pessoas">5 a 6 Pessoas</option>
+                                        <option value="Grupo (7+ Pessoas)">Grupo (7+ Pessoas)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Aviso Automático de Segunda-feira Encerrada -->
+                            <div id="monday-warning" class="hidden p-3.5 bg-linenWarm editorial-box border-l-4 border-l-terracotta text-xs text-espresso">
+                                O Restaurante Moquecas encerra às segundas-feiras. A data foi ajustada automaticamente para terça-feira.
+                            </div>
+
+                            <!-- Escolha do Ambiente -->
+                            <div>
+                                <span class="block text-[11px] uppercase tracking-wider font-semibold text-mutedInk mb-2.5">Escolha do Ambiente</span>
+                                <div class="grid sm:grid-cols-2 gap-3">
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="env_option" value="Salão Principal Climatizado" checked class="peer sr-only">
+                                        <div class="p-3.5 editorial-box bg-linen/50 peer-checked:bg-espresso peer-checked:text-surface peer-checked:border-espresso transition-colors flex items-center justify-between">
+                                            <span class="text-xs font-semibold">Salão Principal Climatizado</span>
+                                            <i class="fa-solid fa-snowflake text-[11px] opacity-70"></i>
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="env_option" value="Mesa junto às Janelas Panorâmicas" class="peer sr-only">
+                                        <div class="p-3.5 editorial-box bg-linen/50 peer-checked:bg-espresso peer-checked:text-surface peer-checked:border-espresso transition-colors flex items-center justify-between">
+                                            <span class="text-xs font-semibold">Junto às Janelas Panorâmicas</span>
+                                            <i class="fa-solid fa-sun text-[11px] opacity-70"></i>
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="env_option" value="Almoço Executivo" class="peer sr-only">
+                                        <div class="p-3.5 editorial-box bg-linen/50 peer-checked:bg-espresso peer-checked:text-surface peer-checked:border-espresso transition-colors flex items-center justify-between">
+                                            <span class="text-xs font-semibold">Almoço Executivo</span>
+                                            <i class="fa-solid fa-briefcase text-[11px] opacity-70"></i>
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="env_option" value="Jantar em Grupo" class="peer sr-only">
+                                        <div class="p-3.5 editorial-box bg-linen/50 peer-checked:bg-espresso peer-checked:text-surface peer-checked:border-espresso transition-colors flex items-center justify-between">
+                                            <span class="text-xs font-semibold">Jantar em Grupo</span>
+                                            <i class="fa-solid fa-users text-[11px] opacity-70"></i>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Lista Sincronizada de Pratos Pré-Selecionados -->
+                            <div id="booking-dishes-wrapper" class="hidden p-4 bg-linenWarm editorial-box space-y-2.5">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-[11px] uppercase tracking-wider font-semibold text-terracotta">Pratos Pré-Selecionados da Ementa</span>
+                                    <a href="#ementa" class="text-[11px] text-espresso underline hover:text-terracotta">+ Adicionar mais</a>
+                                </div>
+                                <div id="booking-dishes-list" class="flex flex-wrap gap-2">
+                                    <!-- Chips com botão remover -->
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="bk-notes" class="block text-[11px] uppercase tracking-wider font-semibold text-mutedInk mb-2">Observações Especiais (Opcional)</label>
+                                <textarea id="bk-notes" rows="2" placeholder="Ex: Cadeira para criança, celebração de aniversário, preferência de ponto..." class="w-full px-4 py-3 bg-linen/70 editorial-box focus:bg-surface focus:border-terracotta focus:outline-none text-sm text-espresso"></textarea>
+                            </div>
+
+                            <div class="pt-1 flex flex-col sm:flex-row gap-3">
+                                <button type="submit" class="flex-1 py-4 px-6 bg-terracotta hover:bg-terracottaDark text-surface text-xs uppercase tracking-[0.16em] font-semibold transition-colors cursor-pointer">
+                                    Gerar Comprovativo de Reserva
+                                </button>
+                                <a href="tel:+244945567053" class="py-4 px-6 bg-linenWarm hover:bg-hairline/70 text-espresso editorial-box text-xs uppercase tracking-[0.16em] font-semibold transition-colors inline-flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-phone text-[11px] text-terracotta"></i>
+                                    <span>Ligar Direto</span>
+                                </a>
+                            </div>
+                        </form>
+
+                        <!-- Comprovativo Digital Gerado -->
+                        <div id="booking-receipt" class="hidden space-y-6 reveal">
+                            <div class="pb-5 editorial-b flex flex-wrap items-start justify-between gap-4">
+                                <div>
+                                    <span class="text-[11px] uppercase tracking-[0.2em] text-terracotta font-semibold">Comprovativo Digital · <strong id="rec-code">#MOQ-0000</strong></span>
+                                    <h3 class="font-serif text-3xl text-espresso mt-1">Reserva preparada, <span id="rec-name">Cliente</span>.</h3>
+                                </div>
+                                <span class="px-3 py-1 bg-linenWarm editorial-box text-[11px] uppercase tracking-wider font-semibold text-espresso">
+                                    Benfica · Luanda
+                                </span>
+                            </div>
+
+                            <div id="rec-details" class="p-5 bg-linen/80 editorial-box text-sm text-espresso space-y-2"></div>
+
+                            <p class="text-xs text-mutedInk leading-relaxed">
+                                Descarregue o evento para o seu calendário (<strong>.ics</strong>) ou envie o resumo diretamente por chamada telefónica ou SMS para o número <strong>+244 945 567 053</strong> para validação imediata junto da nossa equipa.
+                            </p>
+
+                            <div class="grid sm:grid-cols-2 gap-3">
+                                <a href="tel:+244945567053" class="py-3.5 px-5 bg-terracotta hover:bg-terracottaDark text-surface text-xs uppercase tracking-wider font-semibold text-center transition-colors inline-flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-phone text-[11px]"></i>
+                                    <span>Confirmar por Chamada (+244 945 567 053)</span>
+                                </a>
+                                <a id="rec-sms-btn" href="sms:+244945567053" class="py-3.5 px-5 bg-espresso hover:bg-espressoSoft text-surface text-xs uppercase tracking-wider font-semibold text-center transition-colors inline-flex items-center justify-center gap-2">
+                                    <i class="fa-regular fa-comment-dots text-sm text-brass"></i>
+                                    <span>Confirmar por SMS</span>
+                                </a>
+                            </div>
+
+                            <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+                                <button onclick="downloadICS()" class="py-2.5 px-4 bg-surface hover:bg-linen text-espresso editorial-box text-xs uppercase tracking-wider font-semibold transition-colors cursor-pointer inline-flex items-center gap-2">
+                                    <i class="fa-regular fa-calendar text-terracotta"></i>
+                                    <span>Guardar no Calendário (.ics)</span>
+                                </button>
+                                <button onclick="resetBookingView()" class="py-2.5 px-3 text-xs text-mutedInk hover:text-espresso underline cursor-pointer">
+                                    Editar dados da reserva
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Localização & Rodapé Institucional -->
+    <footer id="localizacao" class="bg-surface pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-14 editorial-b">
+                <!-- Identidade -->
+                <div class="lg:col-span-4 space-y-4">
+                    <div>
+                        <span class="font-serif text-2xl font-semibold text-espresso block">Restaurante Moquecas</span>
+                        <span class="text-[10px] uppercase tracking-[0.22em] text-terracotta font-semibold">Sabores do Brasil e Mais Além</span>
+                    </div>
+                    <p class="text-sm text-mutedInk leading-relaxed">
+                        Moquecas na panela de barro, entradas costeiras, caipirinhas frescas e ambiente acolhedor no Complexo Turístico Beja, Benfica, Luanda.
+                    </p>
+                    <div class="pt-1 flex flex-wrap gap-2.5">
+                        <a href="https://maps.app.goo.gl/Ra9mD9tgSv3NqC2BA" target="_blank" rel="noopener" class="px-4 py-2.5 bg-linenWarm hover:bg-hairline/70 text-espresso editorial-box text-xs font-semibold transition-colors inline-flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-terracotta"></i>
+                            <span>Abrir no Google Maps</span>
+                        </a>
+                        <a href="https://www.instagram.com/restaurante_moquecas" target="_blank" rel="noopener" class="px-4 py-2.5 bg-surface hover:bg-linen text-espresso editorial-box text-xs font-semibold transition-colors inline-flex items-center gap-1.5">
+                            <i class="fa-brands fa-instagram text-terracotta"></i>
+                            <span>@restaurante_moquecas</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Endereço & Telemóvel -->
+                <div class="lg:col-span-4 space-y-3">
+                    <h4 class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Endereço & Telemóvel</h4>
+                    <p class="text-sm text-espresso leading-relaxed">
+                        Complexo Turístico Beja<br>
+                        Benfica, Luanda · Angola<br>
+                        <span class="text-xs text-mutedInk">Estacionamento gratuito no complexo e na rua</span>
+                    </p>
+                    <div class="pt-2 space-y-1">
+                        <p class="text-xs uppercase tracking-wider text-mutedInk">Telemóvel Direto / SMS</p>
+                        <a href="tel:+244945567053" class="font-serif text-3xl font-medium text-terracotta hover:text-espresso transition-colors inline-block">
+                            +244 945 567 053
+                        </a>
+                        <div class="pt-1">
+                            <button onclick="copyPhoneNumber('copy-footer-btn', 'Número Copiado!')" id="copy-footer-btn" class="text-xs text-mutedInk hover:text-espresso underline cursor-pointer">
+                                Copiar número de telemóvel
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Horário Detalhado -->
+                <div class="lg:col-span-4 space-y-3">
+                    <h4 class="text-xs uppercase tracking-[0.2em] text-terracotta font-semibold">Horário de Funcionamento</h4>
+                    <ul class="text-sm text-mutedInk space-y-2.5">
+                        <li class="flex justify-between pb-2 editorial-b">
+                            <span>Terça-feira a Domingo</span>
+                            <strong class="text-espresso font-semibold">08h00 – 22h00</strong>
+                        </li>
+                        <li class="flex justify-between text-terracotta">
+                            <span>Segunda-feira</span>
+                            <strong class="font-semibold">Encerrado</strong>
+                        </li>
+                    </ul>
+                    <div class="pt-2 flex flex-wrap gap-2 text-[11px] text-mutedInk">
+                        <span class="px-2.5 py-1 bg-linen editorial-box">Salão Climatizado</span>
+                        <span class="px-2.5 py-1 bg-linen editorial-box">Multicaixa & Cartões</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-mutedInk">
+                <p>© <span id="footer-year"></span> Restaurante Moquecas · Complexo Turístico Beja, Benfica, Luanda.</p>
+                <p>Sabores do Brasil e Mais Além · Angola.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante Discreto para Ligação Direta ou Painel de Contacto Rápido -->
+    <div class="fixed bottom-4 right-4 z-40 flex items-center gap-2">
+        <a href="tel:+244945567053" class="bg-espresso hover:bg-terracotta text-surface px-4 py-3.5 shadow-xl border border-white/15 transition-colors flex items-center gap-2.5" aria-label="Ligar para +244 945 567 053">
+            <i class="fa-solid fa-phone text-xs text-terracotta"></i>
+            <span class="text-xs uppercase tracking-wider font-semibold">945 567 053</span>
+        </a>
+        <button onclick="openContactDrawer()" class="bg-terracotta hover:bg-terracottaDark text-surface px-3.5 py-3.5 shadow-xl transition-colors cursor-pointer" aria-label="Abrir opções rápidas de contacto telefónico e SMS" title="Opções rápidas: Ligar, Copiar ou SMS">
+            <i class="fa-regular fa-comment-dots text-sm"></i>
+        </button>
+    </div>
+
+    <!-- Painel Modal de Contacto Rápido (Telefone Direto, SMS & Cópia) -->
+    <div id="contact-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-espresso/70 backdrop-blur-xs">
+        <div class="bg-surface w-full max-w-md editorial-box shadow-2xl overflow-hidden reveal">
+            <div class="bg-espresso text-surface p-6 flex items-start justify-between">
+                <div>
+                    <span class="text-[10px] uppercase tracking-[0.22em] text-brass font-semibold block">Contacto Direto · Benfica, Luanda</span>
+                    <h3 class="font-serif text-2xl font-medium mt-1">Restaurante Moquecas</h3>
+                    <p class="text-xs text-linen/75 mt-1">Complexo Turístico Beja · Ter–Dom (08h00–22h00)</p>
+                </div>
+                <button onclick="closeContactDrawer()" aria-label="Fechar janela de contacto" class="p-2 text-linen/70 hover:text-surface cursor-pointer">
+                    <i class="fa-solid fa-xmark text-base"></i>
+                </button>
+            </div>
+
+            <div class="p-6 space-y-5">
+                <div class="p-4 bg-linen editorial-box text-center space-y-1">
+                    <span class="text-[10px] uppercase tracking-widest text-mutedInk font-semibold block">Telemóvel Oficial do Restaurante</span>
+                    <a href="tel:+244945567053" class="font-serif text-3xl font-semibold text-espresso hover:text-terracotta transition-colors block py-1">
+                        +244 945 567 053
+                    </a>
+                    <button onclick="copyPhoneNumber('modal-copy-btn', 'Número Copiado!')" id="modal-copy-btn" class="text-xs text-terracotta hover:underline font-medium cursor-pointer">
+                        Copiar número para a área de transferência
+                    </button>
+                </div>
+
+                <!-- Atalhos de SMS Pré-Preenchidos -->
+                <div class="space-y-2">
+                    <span class="text-[11px] uppercase tracking-wider font-semibold text-mutedInk block">Enviar SMS Rápido Pré-Preenchido:</span>
+                    <div class="grid gap-2">
+                        <a href="sms:+244945567053?body=Ol%C3%A1%20Restaurante%20Moquecas!%20Gostaria%20de%20reservar%20uma%20mesa%20no%20Complexo%20Beja." class="p-3 bg-linen/70 hover:bg-linenWarm editorial-box text-xs text-espresso flex items-center justify-between transition-colors">
+                            <span><strong>Pedir Reserva por SMS</strong> — Solicitar mesa</span>
+                            <i class="fa-solid fa-arrow-right text-[10px] text-terracotta"></i>
+                        </a>
+                        <a href="sms:+244945567053?body=Ol%C3%A1%20Restaurante%20Moquecas!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20ementa%20ou%20disponibilidade%20de%20hoje." class="p-3 bg-linen/70 hover:bg-linenWarm editorial-box text-xs text-espresso flex items-center justify-between transition-colors">
+                            <span><strong>Esclarecer Dúvidas</strong> — Ementa ou horários</span>
+                            <i class="fa-solid fa-arrow-right text-[10px] text-terracotta"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3 pt-1">
+                    <a href="tel:+244945567053" class="py-3.5 px-4 bg-terracotta hover:bg-terracottaDark text-surface text-xs uppercase tracking-wider font-semibold text-center transition-colors flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-phone text-[11px]"></i>
+                        <span>Ligar Agora</span>
+                    </a>
+                    <a href="#reservas" onclick="closeContactDrawer()" class="py-3.5 px-4 bg-espresso hover:bg-espressoSoft text-surface text-xs uppercase tracking-wider font-semibold text-center transition-colors flex items-center justify-center gap-2">
+                        <span>Formulário Online</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Completo -->
+    <script>
+        const menuData = [
+            // Moquecas na Panela de Barro
+            {
+                id: "moq-peixe-costa",
+                category: "moquecas",
+                name: "Moqueca de Peixe Fresco da Costa",
+                badge: "Clássico",
+                portion: "Para 2 pessoas",
+                desc: "Postas altas de peixe fresco da costa angolana cozinhadas na panela de barro com leite de coco artesanal, azeite de dendém, tomate, pimentos e coentros frescos."
+            },
+            {
+                id: "moq-mista-peixe-camarao",
+                category: "moquecas",
+                name: "Moqueca Mista de Peixe e Camarão",
+                badge: "Mais Pedida",
+                portion: "Para 2 pessoas",
+                desc: "A combinação emblemática da casa: peixe fresco selecionado e camarão graúdo imersos em caldo aromático de coco e dendém, servida borbulhante à mesa."
+            },
+            {
+                id: "moq-camarao-tigre",
+                category: "moquecas",
+                name: "Moqueca de Camarão Tigre",
+                badge: "Especialidade",
+                portion: "Para 2 pessoas",
+                desc: "Camarões tigre suculentos preparados lentamente no barro com leite de coco fresco, cebola roxa, pimentos coloridos e perfume de lima e coentros."
+            },
+            {
+                id: "moq-vegetariana",
+                category: "moquecas",
+                name: "Moqueca Vegetariana de Banana-da-Terra e Palmito",
+                badge: "Vegetariana",
+                portion: "Individual ou Partilha",
+                desc: "Banana-da-terra dourada, rodelas macias de palmito, tomate maduro e leite de coco cremoso com toque suave de dendém."
+            },
+
+            // Entradas & Petiscos
+            {
+                id: "ent-bolinhos-bacalhau",
+                category: "entradas",
+                name: "Bolinhos de Bacalhau",
+                badge: "Tradição",
+                portion: "6 Unidades",
+                desc: "Dourados e estaladiços por fora, macios por dentro, servidos bem quentes com gomos de lima fresca."
+            },
+            {
+                id: "ent-camarao-alho-oleo",
+                category: "entradas",
+                name: "Camarão ao Alho e Óleo",
+                badge: "Para Partilhar",
+                portion: "Porção",
+                desc: "Camarões salteados no ponto com alho laminado dourado, azeite, salsa fresca e leve toque de malagueta."
+            },
+            {
+                id: "ent-dadinhos-tapioca",
+                category: "entradas",
+                name: "Dadinhos de Tapioca com Melado",
+                badge: "Sabor do Brasil",
+                portion: "8 Unidades",
+                desc: "Cubos crocantes de tapioca granulada e queijo coalho servidos com melado de cana-de-açúcar."
+            },
+            {
+                id: "ent-casquinha-caranguejo",
+                category: "entradas",
+                name: "Casquinha de Caranguejo",
+                badge: "Costeira",
+                portion: "Individual",
+                desc: "Carne de caranguejo refogada com temperos frescos, leite de coco e farofa crocante gratinada."
+            },
+
+            // Acompanhamentos, Sobremesas & Bar
+            {
+                id: "bar-pirao-farofa-arroz",
+                category: "acompanhamentos-bar",
+                name: "Pirão de Peixe, Farofa de Dendê & Arroz de Coco",
+                badge: "Guarnições",
+                portion: "Acompanhamento",
+                desc: "Pirão aveludado feito no caldo da moqueca, farofa crocante de mandioca no dendê e arroz branco soltinho com coco."
+            },
+            {
+                id: "bar-pudim-leite",
+                category: "acompanhamentos-bar",
+                name: "Pudim de Leite Condensado",
+                badge: "Sobremesa",
+                portion: "Fatia",
+                desc: "Textura lisa e cremosa com calda brilhante de caramelo artesanal."
+            },
+            {
+                id: "bar-caipirinhas",
+                category: "acompanhamentos-bar",
+                name: "Caipirinhas Tropicais",
+                badge: "Bar",
+                portion: "Copo",
+                desc: "Preparadas no momento com lima fresca, maracujá ou frutas tropicais da época."
+            },
+            {
+                id: "bar-cervejas-geladas",
+                category: "acompanhamentos-bar",
+                name: "Cervejas Geladas & Vinhos Frescos",
+                badge: "Bar",
+                portion: "Garrafa / Copo",
+                desc: "Seleção de cervejas servidas extremamente geladas, vinhos brancos, rosés e café expresso."
+            }
+        ];
+
+        let currentCategory = "moquecas";
+        let selectedDishes = [];
+        let lastReservation = null;
+
+        function selectMenuCategory(cat) {
+            currentCategory = cat;
+
+            document.querySelectorAll('.menu-cat-btn').forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.className = "menu-cat-btn px-5 py-3 text-xs uppercase tracking-wider font-semibold transition-colors cursor-pointer bg-espresso text-surface";
+                } else {
+                    btn.className = "menu-cat-btn px-5 py-3 text-xs uppercase tracking-wider font-semibold transition-colors cursor-pointer bg-linen text-mutedInk editorial-box hover:text-espresso";
+                }
+            });
+
+            const container = document.getElementById('menu-items-container');
+            const filtered = menuData.filter(item => item.category === cat);
+
+            container.innerHTML = filtered.map(item => {
+                const isAdded = selectedDishes.some(d => d.id === item.id);
+                return `
+                    <div class="py-5 editorial-b flex items-start justify-between gap-4">
+                        <div class="space-y-1.5">
+                            <div class="flex flex-wrap items-center gap-2.5">
+                                <h3 class="font-serif text-2xl font-medium text-espresso">${item.name}</h3>
+                                ${item.badge ? `<span class="text-[10px] uppercase tracking-widest px-2 py-0.5 bg-linenWarm editorial-box text-terracotta font-semibold">${item.badge}</span>` : ''}
+                            </div>
+                            <p class="text-xs text-mutedInk leading-relaxed max-w-md">${item.desc}</p>
+                        </div>
+                        <div class="text-right shrink-0 space-y-2">
+                            <span class="text-xs font-medium text-foliage block">${item.portion}</span>
+                            <button onclick="toggleSelectedDish('${item.id}')" class="text-[11px] uppercase tracking-wider font-semibold px-3.5 py-1.5 transition-colors cursor-pointer ${isAdded ? 'bg-terracotta text-surface' : 'bg-linen hover:bg-linenWarm text-espresso editorial-box'}">
+                                ${isAdded ? 'Adicionado ✓' : '+ Adicionar à Reserva'}
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function toggleSelectedDish(id) {
+            const idx = selectedDishes.findIndex(d => d.id === id);
+            if (idx > -1) {
+                selectedDishes.splice(idx, 1);
+            } else {
+                const found = menuData.find(d => d.id === id);
+                if (found) selectedDishes.push(found);
+            }
+            selectMenuCategory(currentCategory);
+            syncSelectedDishesUI();
+        }
+
+        function removeSelectedDish(id) {
+            selectedDishes = selectedDishes.filter(d => d.id !== id);
+            selectMenuCategory(currentCategory);
+            syncSelectedDishesUI();
+        }
+
+        function clearAllSelectedDishes() {
+            selectedDishes = [];
+            selectMenuCategory(currentCategory);
+            syncSelectedDishesUI();
+        }
+
+        function syncSelectedDishesUI() {
+            const bar = document.getElementById('selected-dishes-bar');
+            const bookingWrapper = document.getElementById('booking-dishes-wrapper');
+            const bookingList = document.getElementById('booking-dishes-list');
+
+            if (selectedDishes.length === 0) {
+                bar.classList.add('hidden');
+                bookingWrapper.classList.add('hidden');
+                return;
+            }
+
+            bar.classList.remove('hidden');
+            document.getElementById('selected-count').textContent = selectedDishes.length;
+            document.getElementById('selected-summary-text').textContent = selectedDishes.map(d => d.name).join(' · ');
+
+            bookingWrapper.classList.remove('hidden');
+            bookingList.innerHTML = selectedDishes.map(d => `
+                <span class="inline-flex items-center gap-2 px-3 py-1.5 bg-surface editorial-box text-xs text-espresso">
+                    <span>${d.name}</span>
+                    <button type="button" onclick="removeSelectedDish('${d.id}')" aria-label="Remover ${d.name}" class="text-terracotta hover:text-espresso font-bold cursor-pointer">×</button>
+                </span>
+            `).join('');
+        }
+
+        // Indicador dinâmico ao vivo no fuso horário de Luanda (Africa/Luanda - WAT)
+        // Terça a Domingo: 08h00 – 22h00 | Segunda-feira: Encerrado
+        function updateLuandaLiveStatus() {
+            const el = document.getElementById('luanda-live-status');
+            try {
+                const now = new Date();
+                const luandaStr = now.toLocaleString("en-US", { timeZone: "Africa/Luanda" });
+                const luandaTime = new Date(luandaStr);
+                const day = luandaTime.getDay(); // 0=Dom, 1=Seg, 2=Ter ... 6=Sáb
+                const hourDecimal = luandaTime.getHours() + luandaTime.getMinutes() / 60;
+
+                let isOpen = false;
+                let msg = "";
+
+                if (day === 1) {
+                    isOpen = false;
+                    msg = "Encerrado (fecha às segundas-feiras) · Reabre Terça às 08h00";
+                } else {
+                    isOpen = hourDecimal >= 8 && hourDecimal < 22;
+                    msg = isOpen
+                        ? "Aberto agora (até às 22h00)"
+                        : "Encerrado · Terça a Domingo das 08h00 às 22h00";
+                }
+
+                el.innerHTML = `
+                    <span class="w-2 h-2 rounded-full ${isOpen ? 'bg-emerald-400' : 'bg-amber-400'}"></span>
+                    <span>${msg}</span>
+                `;
+            } catch (e) {
+                el.innerHTML = `<span>Terça a Domingo: 08h00 – 22h00 (Encerrado às segundas)</span>`;
+            }
+        }
+
+        // Validação de data e hora (08h00 às 21h30, bloqueando segunda-feira)
+        function initBookingControls() {
+            const dateInput = document.getElementById('bk-date');
+            const timeSelect = document.getElementById('bk-time');
+
+            const slots = [];
+            for (let h = 8; h <= 21; h++) {
+                const hh = String(h).padStart(2, '0');
+                slots.push(`${hh}:00`);
+                slots.push(`${hh}:30`);
+            }
+            timeSelect.innerHTML = slots.map(s => `<option value="${s}">${s}</option>`).join('');
+            timeSelect.value = "13:00";
+
+            const today = new Date();
+            if (today.getDay() === 1) {
+                today.setDate(today.getDate() + 1);
+            }
+            dateInput.min = new Date().toISOString().split('T')[0];
+            dateInput.value = today.toISOString().split('T')[0];
+        }
+
+        function validateBookingDate() {
+            const dateInput = document.getElementById('bk-date');
+            const warning = document.getElementById('monday-warning');
+            if (!dateInput.value) return;
+
+            const selected = new Date(dateInput.value + 'T12:00:00');
+            if (selected.getDay() === 1) {
+                warning.classList.remove('hidden');
+                selected.setDate(selected.getDate() + 1);
+                dateInput.value = selected.toISOString().split('T')[0];
+            } else {
+                warning.classList.add('hidden');
+            }
+        }
+
+        function handleReservationSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('bk-name').value.trim();
+            const phone = document.getElementById('bk-phone').value.trim();
+            const dateRaw = document.getElementById('bk-date').value;
+            const time = document.getElementById('bk-time').value;
+            const guests = document.getElementById('bk-guests').value;
+            const env = document.querySelector('input[name="env_option"]:checked')?.value || "Salão Principal Climatizado";
+            const notes = document.getElementById('bk-notes').value.trim();
+            const dishesText = selectedDishes.map(d => d.name).join(', ');
+
+            const code = "#MOQ-" + Math.floor(1000 + Math.random() * 9000);
+            const dateFormatted = dateRaw.split('-').reverse().join('/');
+
+            lastReservation = { code, name, phone, dateRaw, dateFormatted, time, guests, env, notes, dishesText };
+
+            document.getElementById('rec-code').textContent = code;
+            document.getElementById('rec-name').textContent = name;
+            document.getElementById('rec-details').innerHTML = `
+                <div class="flex justify-between py-1.5 editorial-b"><span>Data & Hora:</span><strong>${dateFormatted} às ${time}</strong></div>
+                <div class="flex justify-between py-1.5 editorial-b"><span>Lugares & Ambiente:</span><strong>${guests} · ${env}</strong></div>
+                <div class="flex justify-between py-1.5 ${dishesText || notes ? 'editorial-b' : ''}"><span>Contacto:</span><strong>${phone}</strong></div>
+                ${dishesText ? `<div class="py-1.5 ${notes ? 'editorial-b' : ''} text-xs"><strong>Pratos Pré-Selecionados:</strong> ${dishesText}</div>` : ''}
+                ${notes ? `<div class="pt-1.5 text-xs text-mutedInk"><strong>Observações:</strong> ${notes}</div>` : ''}
+            `;
+
+            const smsMessage = encodeURIComponent(
+                `Olá Restaurante Moquecas! Reserva ${code}: ${name}, ${guests}, dia ${dateFormatted} às ${time} (${env}).` +
+                (dishesText ? ` Pratos: ${dishesText}.` : '') +
+                (notes ? ` Obs: ${notes}` : '')
+            );
+            document.getElementById('rec-sms-btn').href = `sms:+244945567053?body=${smsMessage}`;
+
+            document.getElementById('booking-form').classList.add('hidden');
+            document.getElementById('booking-receipt').classList.remove('hidden');
+        }
+
+        function resetBookingView() {
+            document.getElementById('booking-receipt').classList.add('hidden');
+            document.getElementById('booking-form').classList.remove('hidden');
+        }
+
+        function downloadICS() {
+            if (!lastReservation) return;
+            const r = lastReservation;
+            const dClean = r.dateRaw.replace(/-/g, '');
+            const tStart = r.time.replace(':', '') + '00';
+            const endHour = String(Math.min(22, parseInt(r.time.split(':')[0], 10) + 2)).padStart(2, '0');
+            const tEnd = endHour + r.time.split(':')[1] + '00';
+
+            const icsLines = [
+                "BEGIN:VCALENDAR",
+                "VERSION:2.0",
+                "PRODID:-//Restaurante Moquecas Benfica Luanda//PT",
+                "BEGIN:VEVENT",
+                `UID:${r.code.replace('#', '')}@restaurantemoquecas.ao`,
+                `DTSTAMP:${dClean}T${tStart}`,
+                `DTSTART:${dClean}T${tStart}`,
+                `DTEND:${dClean}T${tEnd}`,
+                `SUMMARY:Reserva Restaurante Moquecas (${r.guests})`,
+                `LOCATION:Complexo Turístico Beja, Benfica, Luanda, Angola`,
+                `DESCRIPTION:Código ${r.code} · ${r.env}. Telemóvel: +244 945 567 053. ${r.dishesText ? 'Pratos: ' + r.dishesText + '.' : ''} ${r.notes}`,
+                "END:VEVENT",
+                "END:VCALENDAR"
+            ].join("\r\n");
+
+            const blob = new Blob([icsLines], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `Reserva-Moquecas-${r.dateRaw}.ics`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        // Pré-visualizar foto local do salão no Hero
+        function previewCustomHeroPhoto(event) {
+            const file = event.target.files?.[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                document.getElementById('hero-salon-image').src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // Modal de Contacto Rápido & Cópia
+        function openContactDrawer() {
+            const modal = document.getElementById('contact-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeContactDrawer() {
+            const modal = document.getElementById('contact-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function copyPhoneNumber(btnId, feedback) {
+            const temp = document.createElement('input');
+            temp.value = '+244 945 567 053';
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+
+            const btn = document.getElementById(btnId);
+            if (btn) {
+                const orig = btn.textContent;
+                btn.textContent = feedback;
+                setTimeout(() => { btn.textContent = orig; }, 2200);
+            }
+        }
+
+        function closeMobileMenu() {
+            document.getElementById('mobile-menu-drawer').classList.add('hidden');
+        }
+
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu-drawer').classList.toggle('hidden');
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('footer-year').textContent = new Date().getFullYear();
+            selectMenuCategory('moquecas');
+            updateLuandaLiveStatus();
+            initBookingControls();
+            setInterval(updateLuandaLiveStatus, 60000);
+        });
+    </script>
+</body>
+</html>
