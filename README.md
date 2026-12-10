@@ -26,6 +26,8 @@ Web Development
 
 Websites and digital solutions developed for practical use.
 
+[Restaurante Moquecas — Website](https://kyron-santos.github.io/kyron-santos-portfolio/)
+
 Programming
 
 Small programming projects and practical exercises.
